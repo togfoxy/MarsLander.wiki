@@ -5,7 +5,9 @@ Look for the second slab column in that procedure: `Slab.SetLayoutColumn(2)`
 Copy and paste a checkbox for you to use as your checkbox. eg:
 
 `if Slab.CheckBox(GAME_CONFIG.easyMode, "Easy mode") then
+
 	GAME_CONFIG.easyMode= not GAME_CONFIG.easyMode
+
 `end`
 
 Edit your checkbox text and GAME_CONFIG variable.
