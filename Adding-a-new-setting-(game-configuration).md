@@ -4,11 +4,11 @@
 
 3. Copy and paste a checkbox for you to use as your checkbox. eg:
 
-    if Slab.CheckBox(GAME_CONFIG.easyMode, "Easy mode") then
+        if Slab.CheckBox(GAME_CONFIG.easyMode, "Easy mode") then
 
         GAME_CONFIG.easyMode= not GAME_CONFIG.easyMode
 
-    end
+        end
 
 4. Edit your checkbox text and GAME_CONFIG variable.
 
