@@ -14,11 +14,11 @@ Edit your checkbox text and GAME_CONFIG variable.
 
 Determine where in the source code the new variable needs to be tested and impacting the game. eg:
 
-`if GAME_CONFIG.easyMode and lander.money < 0 then
+`if GAME_CONFIG.easyMode and lander.money < 0 then`
 
-	lander.money = 0
+	`lander.money = 0`
 
-end`
+`end`
 
 Test the new code and setting.
 
