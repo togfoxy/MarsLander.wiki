@@ -6,7 +6,7 @@
 
         if Slab.CheckBox(GAME_CONFIG.easyMode, "Easy mode") then
 
-        GAME_CONFIG.easyMode= not GAME_CONFIG.easyMode
+            GAME_CONFIG.easyMode= not GAME_CONFIG.easyMode
 
         end
 
