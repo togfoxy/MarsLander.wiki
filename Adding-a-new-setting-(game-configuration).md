@@ -14,7 +14,7 @@
 
 5. Set a default value for your checkbox in setDefaultGameConfigs() in functions.lua
 
-    GAME_CONFIG.easyMode = false
+        GAME_CONFIG.easyMode = false
 
 6. Determine where in the source code the new variable needs to be tested and impacting the game. eg:
 
