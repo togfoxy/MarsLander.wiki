@@ -1,8 +1,8 @@
-Go to Menus.DrawSettingsMenu in menus.lua
+1. Go to Menus.DrawSettingsMenu in menus.lua
 
-Look for the second slab column in that procedure: `Slab.SetLayoutColumn(2)`
+2. Look for the second slab column in that procedure: `Slab.SetLayoutColumn(2)`
 
-Copy and paste a checkbox for you to use as your checkbox. eg:
+3. Copy and paste a checkbox for you to use as your checkbox. eg:
 
     if Slab.CheckBox(GAME_CONFIG.easyMode, "Easy mode") then
 
@@ -10,9 +10,13 @@ Copy and paste a checkbox for you to use as your checkbox. eg:
 
     end
 
-Edit your checkbox text and GAME_CONFIG variable.
+4. Edit your checkbox text and GAME_CONFIG variable.
 
-Determine where in the source code the new variable needs to be tested and impacting the game. eg:
+5. Set a default value for your checkbox in setDefaultGameConfigs() in functions.lua
+
+    GAME_CONFIG.easyMode = false
+
+6. Determine where in the source code the new variable needs to be tested and impacting the game. eg:
 
     if GAME_CONFIG.easyMode and lander.money < 0 then
 
@@ -20,5 +24,5 @@ Determine where in the source code the new variable needs to be tested and impac
 
     end
 
-Test the new code and setting.
+7. Test the new code and setting.
 
